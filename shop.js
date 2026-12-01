@@ -15,9 +15,9 @@ function getSortMode() {
 function reload() {
     document.getElementById("node_for_insert").innerHTML = "";
     if (getSortMode() === "price") {
-        getResponce();   // сортировка по цене
+        getResponse();   // сортировка по цене
     } else {
-        getResponce1();  // сортировка по названию
+        getResponse1();  // сортировка по названию
     }
 }
 
@@ -36,9 +36,9 @@ function search() {
 /**
  * Загрузка shop.json, сортировка по цене, фильтрация по поиску, вставка карточки в #node_for_insert
  */
-async function getResponce() {
-    const responce = await fetch("shop.json");
-    let content = JSON.parse(await responce.text());
+async function getResponse() {
+    const response = await fetch("shop.json");
+    let content = JSON.parse(await response.text());
 
     content = content.splice(0, 12); // первые 12 товаров
     console.log(content);
@@ -82,9 +82,9 @@ async function getResponce() {
 /**
  * ЗЗагрузка shop.json, сортировка по названию, фильтрация по поиску, вставка карточки в #node_for_insert
  */
-async function getResponce1() {
-    const responce = await fetch("shop.json");
-    let content = JSON.parse(await responce.text());
+async function getResponse1() {
+    const response = await fetch("shop.json");
+    let content = JSON.parse(await response.text());
 
     content = content.splice(0, 12); // первые 12 товаров
     console.log(content);
