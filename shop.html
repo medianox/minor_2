@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Магазин</title>
+
+    <!-- Bootstrap: стили и скрипты -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <div class="container mt-4">
+
+      <!-- Шапка сайта -->
+      <header class="card card-header">
+        <div class="card-body">
+          <h5>Сайт</h5>
+        </div>
+      </header>
+
+      <!-- Навигация по страницам -->
+      <ul class="nav nav-tabs">
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Главная</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="shop.html">Магазин</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="table.html">Размерная сетка</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="form.html">Оставить отзыв</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="me.html">Я и моя ОП</a>
+        </li>
+      </ul>
+
+      <!-- Основное содержимое -->
+      <main class="card-body">
+        <h5 class="card-title text-center" id="top_of_page">Каталог</h5>
+
+        <!-- Сортировка и поиск -->
+        <input type="radio" id="price" name="sort" onchange="sort()"> price
+        <input type="radio" id="title" name="sort" checked onchange="sort()"> title
+        <input type="text" id="search" name="search" onchange="search()"> поиск
+
+        <!-- Форма -->
+        <form action="https://www.bing.com/search?" id="UserEnter" name="UserEnter" target="_blank">
+          <input name="q" type="hidden" value="search">
+
+          <!-- Контейнер для карточек -->
+          <ul class="d-flex flex-row justify-content-around flex-wrap bg-light" id="node_for_insert">
+          </ul>
+
+          <input class="btn btn-primary" type="submit" value="В корзину">
+        </form>
+      </main>
+
+      <!-- Подвал сайта -->
+      <footer class="card card-footer">
+        <div class="card-body">
+          <p>Footer</p>
+        </div>
+      </footer>
+
+    </div>
+
+    <!-- Скрипт магазина -->
+    <script src="shop.js"></script>
+  </body>
+</html>

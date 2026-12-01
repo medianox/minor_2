@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "title": "Футболка",
+    "description": "Хлопок, белая",
+    "price": 900,
+    "img": "./photos/ts_white.jpg",
+    "vendor_code": "TS-001"
+  },
+  {
+    "id": 2,
+    "title": "Джинсы",
+    "description": "Синие, wide leg",
+    "price": 3500,
+    "img": "./photos/jn_wide.jpg",
+    "vendor_code": "JN-002"
+  },
+  {
+    "id": 3,
+    "title": "Платье",
+    "description": "Бархат, красное",
+    "price": 2800,
+    "img": "./photos/ds_red.jpg",
+    "vendor_code": "DS-003"
+  },
+  {
+    "id": 4,
+    "title": "Юбка",
+    "description": "Миди, асимметричная, с кружевом",
+    "price": 1400,
+    "img": "./photos/skirt_white.jpg",
+    "vendor_code": "ST-004"
+  },
+  {
+    "id": 5,
+    "title": "Худи",
+    "description": "С начесом, серое",
+    "price": 3200,
+    "img": "./photos/hd_grey.jpg",
+    "vendor_code": "HD-005"
+  },
+  {
+    "id": 6,
+    "title": "Джинсы",
+    "description": "Голубые, mom",
+    "price": 3350,
+    "img": "./photos/jn_mom.jpg",
+    "vendor_code": "JN-006"
+  },
+  {
+    "id": 7,
+    "title": "Футболка",
+    "description": "Хлопок, черная",
+    "price": 999,
+    "img": "./photos/ts_black.jpg",
+    "vendor_code": "TS-007"
+  },
+  {
+    "id": 8,
+    "title": "Носки",
+    "description": "Новогодние",
+    "price": 300,
+    "img": "./photos/socks.jpg",
+    "vendor_code": "SK-008"
+  },
+  {
+    "id": 9,
+    "title": "Платье",
+    "description": "Макси, облегающее",
+    "price": 2650,
+    "img": "./photos/ds_maxi.jpg",
+    "vendor_code": "DS-009"
+  },
+  {
+    "id": 10,
+    "title": "Куртка",
+    "description": "Ветровка, красная",
+    "price": 3100,
+    "img": "./photos/jk.jpg",
+    "vendor_code": "JK-010"
+  },
+  {
+    "id": 11,
+    "title": "Сумка",
+    "description": "Сумка-саквояж, красная",
+    "price": 1780,
+    "img": "./photos/bag.jpg",
+    "vendor_code": "BG-011"
+  },
+  {
+    "id": 12,
+    "title": "Рубашка",
+    "description": "Клетчатая",
+    "price": 2300,
+    "img": "./photos/shirt.jpg",
+    "vendor_code": "SH-012"
+  }
+]

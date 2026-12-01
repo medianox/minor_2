@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Я и моя ОП</title>
+
+    <!-- Bootstrap: стили и скрипты -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <div class="container mt-4">
+
+      <!-- Шапка сайта -->
+      <header class="card card-header">
+        <div class="card-body">
+          <h5>Сайт</h5>
+        </div>
+      </header>
+
+      <!-- Навигация по страницам -->
+      <ul class="nav nav-tabs">
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Главная</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="shop.html">Магазин</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="table.html">Размерная сетка</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="form.html">Оставить отзыв</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="me.html">Я и моя ОП</a>
+        </li>
+      </ul>
+
+      <!-- Содержимое -->
+      <main class="card-body">
+        <h5 class="card-title text-center" id="program_title">Я и моя образовательная программа</h5>
+
+        <h6 class="card-subtitle">О программе:</h6>
+        <p class="card-text">
+          <span id="program_text"></span>
+          <a id="program_link" target="_blank"><br>Ссылка на программу</a>
+        </p>
+
+        <h6 class="card-subtitle">Участники:</h6>
+        <div id="people" class="d-flex flex-row flex-wrap justify-content-around bg-light"></div>
+      </main>
+
+      <!-- Подвал сайта -->
+      <footer class="card card-footer">
+        <div class="card-body">
+          <p>Footer</p>
+        </div>
+      </footer>
+
+    </div>
+
+    <!-- Скрипт -->
+    <script src="./me.js" defer></script>
+  </body>
+</html>

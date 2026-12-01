@@ -1,0 +1,60 @@
+/* общий стиль */
+body {
+  background: #f5f7fa;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+/* шапка и подвал */
+header.card, footer.card {
+  background: #ffffff;
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,.06);
+  margin-bottom: 12px;
+}
+footer.card { margin-top: 12px; margin-bottom: 0; }
+
+/* вкладки */
+.nav-tabs .nav-link {
+  border-radius: 8px 8px 0 0;
+  color: #444;
+}
+.nav-tabs .nav-link.active {
+  font-weight: 600;
+  color: #0d6efd;
+}
+
+/* заголовки */
+main .card-title + table,
+main .card-title + p,
+main .card-subtitle + p,
+main .card-subtitle + table {
+  margin-top: 1rem;
+}
+main .card-subtitle {
+  margin-top: 1.5rem;
+}
+main > .card-subtitle:first-of-type {
+  margin-top: 0;
+}
+
+/* основной блок */
+main.card-body {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,.06);
+  padding: 20px;
+}
+
+/* карточки товаров */
+#node_for_insert > li {
+  border-radius: 10px;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+#node_for_insert > li:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0,0,0,.12);
+}
+
+/* картинки */
+img { max-width: 100%; height: auto; }
